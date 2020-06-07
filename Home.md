@@ -1,6 +1,10 @@
 # gfw
 
-firewall rule generator
+**a network processor policy to enforcement-rules generator**
+
+Allow expression of network control in a structured declarative document and generate a set of enforceable rules for target packet processing engines.
+
+*Example: declarative policy for iptables rules*.
 
 
 # Documents
